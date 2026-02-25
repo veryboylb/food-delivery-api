@@ -1,0 +1,12 @@
+{
+  "item_name": "pizza",
+  "location": "New York, NY",
+  "comparisons": [
+    {"platform": "ubereats", "restaurant": "Joe's Pizza", "item_name": "Margherita Pizza", "price": 1899, "delivery_fee": 399, "total": 2298},
+    {"platform": "doordash", "restaurant": "Pizza Hut", "item_name": "Pepperoni Pizza", "price": 1699, "delivery_fee": 499, "total": 2198},
+    {"platform": "grubhub", "restaurant": "Tony's Pizza", "item_name": "Cheese Pizza", "price": 1599, "delivery_fee": 199, "total": 1798}
+  ],
+  "cheapest_platform": "grubhub",
+  "cheapest_price": 1798,
+  "price_difference": 500
+}

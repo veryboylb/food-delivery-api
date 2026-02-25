@@ -1,0 +1,43 @@
+{
+  "query": "pizza",
+  "address": "10001, New York, NY",
+  "platform": "all",
+  "count": 3,
+  "restaurants": [
+    {
+      "id": "ue_123",
+      "name": "Joe's Pizza",
+      "platform": "ubereats",
+      "address": "123 Main St, New York, NY",
+      "cuisine": ["Italian", "Pizza"],
+      "rating": 4.5,
+      "review_count": 1234,
+      "price_range": "$$",
+      "delivery_fee": 399,
+      "delivery_time_min": 25,
+      "delivery_time_max": 40,
+      "minimum_order": 1000,
+      "is_open": true,
+      "distance_miles": 0.8,
+      "promotion": "Free delivery on orders over $30"
+    },
+    {
+      "id": "dd_789",
+      "name": "Burger Palace",
+      "platform": "doordash",
+      "cuisine": ["American", "Burgers"],
+      "rating": 4.7,
+      "delivery_fee": 499,
+      "delivery_time_min": 20
+    },
+    {
+      "id": "gh_321",
+      "name": "Taco Fiesta",
+      "platform": "grubhub",
+      "cuisine": ["Mexican", "Tacos"],
+      "rating": 4.4,
+      "delivery_fee": 199,
+      "delivery_time_min": 25
+    }
+  ]
+}
